@@ -1,6 +1,6 @@
 Welcome to the Kangaroo wiki!
 
-See the [FAQ](https://github.com/Littleozzz10/Kangaroo/wiki/FAQ) for information on how to use Kangaroo.
+See the [FAQ](https://github.com/Littleozzz10/Kangaroo/wiki/FAQ) for information on how to use Kangaroo. To get started, visit the [Getting Started](https://github.com/Littleozzz10/Kangaroo/wiki/Getting-Started) page.
 
 Below are images of Kangaroo:
 
