@@ -1,5 +1,8 @@
 # Kangaroo FAQ
 
+## How do I reinstall mods with Kangaroo?
+Once Kangaroo has deleted a mod, you can use Kangaroo to assist in the reinstallation process. When clicking 'Install Mod', you will be redirected to the Steam client, where you will see the Steam console. A command to reinstall the mod will be automatically copied to your clipboard. Pasting that command will begin installing the mod from the Workshop.
+
 ## Why does Kangaroo say there are no mods?
 This can happen for two reasons. The most common is that no mods are installed that match the selected filters. Click 'View > Clear Filters' or press F8 to clear all filters. This also happens if Kangaroo is not directed to the correct Workshop directory. Go to 'File > Open Workshop Directory' and select the folder containing MCC Workshop content.
 
