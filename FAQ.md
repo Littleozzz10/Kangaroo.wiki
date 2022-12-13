@@ -41,3 +41,6 @@ Full support for menu video mods has not been implemented into Kangaroo yet. Cur
 
 ## A mod I selected doesn't show any map files. How do I fix this?
 Assuming the mod is still installed (i.e. you haven't deleted it using Kangaroo), the mod may not have any maps in it; it could just be a menu video mod or a nameplate mod. If the mod adds Halo 4 Spartan Ops maps, those will also not be shown, as support for them hasn't been added yet.
+
+## Running Tool from the mod tools launcher just opens a Command Prompt window. What's going on?
+Right now, Kangaroo cannot run Tool with the parameters already added to the command. To workaround this, Kangaroo opens a Command Prompt to the mod tools' directory and copies the created Tool command to the clipboard. Pasting into CMD should paste the proper Tool command.
